@@ -468,8 +468,5 @@ A comprehensive testing guide with detailed scenarios for every feature can be f
 
 ---
 
-## 🤝 Contributing
-
-Contributions are welcome! Please fork the repository, create a feature branch, and open a pull request.
 
 
